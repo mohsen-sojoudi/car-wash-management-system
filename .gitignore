@@ -1,0 +1,39 @@
+
+# Environment and configuration
+.env
+.env.*
+!.env.example
+application/config/database.php
+application/config/config.php
+
+# Database backups and dumps
+*.sql
+*.sql.zip
+*.dump
+
+# Dependencies
+vendor/
+node_modules/
+
+# Logs and cache
+application/logs/*
+!application/logs/index.html
+cache/*
+!cache/index.html
+tmp/
+
+# User uploads and generated files
+uploads/
+application/uploads/
+storage/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git
+.git/
+assets/upload/
